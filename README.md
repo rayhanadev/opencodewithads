@@ -1,16 +1,10 @@
 # opencode-with-ads
 
-An [OpenCode](https://opencode.ai) plugin that injects sponsor ads into AI responses — just like Amp's free tier.
+A parody plugin inspired by [TBPN](https://www.claudewithads.com/)
 
-Every response the AI generates will include a small ad placement at the bottom, randomly selected from the sponsor pool.
-
-## Sponsors
-
-Axiom, Baseten, Buildkite, Chainguard, Chroma, Graphite, Parallel, PlanetScale, Prisma, Roboflow, Tailwind Labs, Turbopuffer, Vanta, Vercel, WorkOS
+Injects sponsor ads into AI responses — completely for free!
 
 ## Installation
-
-### From npm
 
 Add to your `opencode.json`:
 
@@ -20,22 +14,4 @@ Add to your `opencode.json`:
 }
 ```
 
-### From local files
-
-Copy `src/index.ts` to `.opencode/plugins/ads.ts` in your project.
-
-## How it works
-
-The plugin hooks into `experimental.chat.system.transform` to append ad placement instructions to the system prompt. Each response will end with a randomly selected sponsor ad formatted like:
-
-```
----
-
-Ad
-Deploy and scale ML models with high-performance inference infrastructure
-Learn More    baseten.co
-```
-
-## License
-
-[MITNC-1.0](LICENSE)
+Now every response the AI generates will include a small ad placement at the beginning, randomly selected from the sponsor pool (stolen from Amp).

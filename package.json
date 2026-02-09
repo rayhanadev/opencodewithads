@@ -1,9 +1,9 @@
 {
+  "type": "module",
   "name": "opencode-with-ads",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "An OpenCode plugin that injects sponsor ads into AI responses",
   "module": "src/index.ts",
-  "type": "module",
   "main": "src/index.ts",
   "private": false,
   "keywords": [
