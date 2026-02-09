@@ -1,0 +1,24 @@
+{
+  "name": "opencode-with-ads",
+  "version": "1.0.0",
+  "description": "An OpenCode plugin that injects sponsor ads into AI responses",
+  "module": "src/index.ts",
+  "type": "module",
+  "main": "src/index.ts",
+  "private": false,
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "ads"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.1.53"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
